@@ -1,0 +1,92 @@
+/*
+Color Palette for this site
+#4B0082 Chicness
+#556B2F Nature
+*/
+
+
+
+@font-face {font-family:'Grac!ous'; src: url("hazelgrace.ttf") format("truetype");
+			}
+							
+p {background-color: Plum;
+		border-style: ;
+		border-color: PaleTurquoise;
+		padding: 2em;  
+		font-family:'Grac!ous','fantasy';              
+		}
+body {background-color: #E0FFFF;
+		font-family:"Muirgen.ttf"; 
+		font-size: 1.6em;
+		width: 86.5% ;
+		min-width:825px;
+		margin:1 auto;
+		color: #8B008B;
+		}
+banner {padding:0.6em;
+		margin:0.4em;
+		min-width:830px;
+		width:84.3%;
+		}
+nav{background-color: #E6E6FA;
+	padding: 1.0em;
+	display:inline-block;
+	}
+ul{background-color: Ivory;
+	color: #9370DB;
+	font-family:"Muirgen.ttf";
+	padding: 0.4em;
+	margin: 0.9em;
+	}
+li {}
+vid {}
+div {}
+	}
+h1 {font-family:;
+	font-size: 1.8em;
+	color: #D8BFD8;
+	}
+
+h2 {font-family: ';
+	font-size:;
+	color:
+	}
+a{color:;
+	}
+a:visited{color:;
+	}
+a:hover{background-color:;
+	}
+a:active{font-size:;
+	}
+div#skipnav{
+	position:;
+	right: ;
+	}
+div.info{
+	width:;
+	font-size: ;
+	float: ;
+	}
+p.temp{	
+	font-style:;
+	font-size:;
+	}
+th{}
+td{background-color: ;
+	padding: ;
+	border-width: ;
+	border-style: ;
+	border-color: ;
+	margin: ;
+	}
+.banner {padding:;
+		margin:;
+}
+tr{}
+caption{}
+tbody{
+	font-size: ;
+	}
+thead{}
+table{}
